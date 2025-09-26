@@ -27,9 +27,10 @@ const getBlogById = async (req, res)=>{
 const sortByTerm = async (req, res)=>{
     const { term } = req.query
     let blogs = await readB()
-    if (!term) return res.status(404).json({message: `#$Blogs with tag {term} not found`})
     
     const sortedBlogs = blogs.filter(b => b.tags.some(tag=>String(tag).toLowerCase().includes(term.toLowerCase())))
+
+    if(sortedBlogs.length === 0) return res.status(404).json({message: `#Blogs with tag ${term} not found`})
 
     res.status(200).json(sortedBlogs)
 }

@@ -22,5 +22,16 @@
     ],
     "createdAt": "9/26/2025, 12:26:53 PM",
     "updatedAt": "9/26/2025, 12:26:53 PM"
+  },
+  {
+    "id": "vz864goj8",
+    "title": "My updated Blog Post",
+    "content": "This is the content of my updated blog post.",
+    "category": "Technology",
+    "tags": [
+      "Programming"
+    ],
+    "createdAt": "9/26/2025, 2:04:27 PM",
+    "updatedAt": "9/26/2025, 2:05:32 PM"
   }
 ]
